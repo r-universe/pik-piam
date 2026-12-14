@@ -35,6 +35,9 @@
 [submodule "edgeTransport"]
 	path = edgeTransport
 	url = https://github.com/pik-piam/edgeTransport
+[submodule "edgebuildings"]
+	path = edgebuildings
+	url = https://github.com/pik-piam/edgebuildings
 [submodule "gdx"]
 	path = gdx
 	url = https://github.com/pik-piam/gdx
